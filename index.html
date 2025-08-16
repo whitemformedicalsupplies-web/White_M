@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>وايت إم – للمستلزمات الطبية | WM Medical</title>
+    <style>
+    :root{
+      --wm-blue:#367bba;
+      --wm-gold:#f0c259;
+      --wm-steel:#7b9cbe;
+      --wm-ink:#1f2937;
+      --wm-bg:#f7f6f1;
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Noto Kufi Arabic",sans-serif;color:var(--wm-ink);background:linear-gradient(180deg,var(--wm-bg) 0%,#fff 40%)}
+    .container{max-width:1120px;margin:auto;padding:0 16px}
+    .header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.85);backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid #0001}
+    .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:10px}
+    .brand img{height:44px;width:auto;object-fit:contain;border-radius:8px;box-shadow:0 1px 1px #0001;border:1px solid #0001}
+    .brand span{color:var(--wm-blue);font-weight:600}
+    .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--wm-steel);padding:8px 12px;border-radius:999px;background:#fff;color:var(--wm-blue);cursor:pointer}
+    .btn.primary{border-color:transparent;background:var(--wm-blue);color:#fff}
+    .hero{padding:56px 0}
+    .grid{display:grid;gap:16px}
+    .g-2{grid-template-columns:1fr}
+    @media (min-width:800px){.g-2{grid-template-columns:1fr 1fr}}
+    h1{margin:0;font-size:clamp(28px,4vw,40px);color:var(--wm-blue)}
+    h2{font-size:24px;margin:0 0 6px;color:var(--wm-blue)}
+    p{line-height:1.8}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .chip{border:1px solid var(--wm-steel);color:var(--wm-steel);padding:6px 10px;border-radius:999px;font-size:12px}
+    .card{background:#fff;border-radius:var(--radius);padding:18px;box-shadow:0 4px 14px #0000000a;border:1px solid #0001}
+    .cards{display:grid;gap:16px}
+    .cards.cols-4{grid-template-columns:1fr}
+    @media (min-width:700px){.cards.cols-4{grid-template-columns:repeat(2,1fr)}}
+    @media (min-width:1000px){.cards.cols-4{grid-template-columns:repeat(4,1fr)}}
+    .dash{border:1.5px dashed var(--wm-steel);}
+    .placeholder{height:80px;border-radius:var(--radius);display:grid;place-items:center;color:#6b7280;font-size:12px}
+    .palette{display:grid;grid-template-columns:repeat(4,1fr)}
+    .palette div{height:8px}
+    .contact-grid{display:grid;gap:20px}
+    @media (min-width:900px){.contact-grid{grid-template-columns:1fr 1fr}}
+    .field{display:block}
+    .field input,.field textarea{width:100%;border:1px solid var(--wm-steel);border-radius:12px;padding:10px 12px;font:inherit}
+    .field textarea{min-height:120px;resize:vertical}
+    .hero img {max-width:200px;height:auto;display:block;margin:auto;border-radius:var(--radius);border:1px solid #ddd;}
+    footer{margin-top:36px;border-top:1px solid #0001}
+    .foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between;color:#6b7280;font-size:12px;padding:16px 0}
+    .dots{display:flex;align-items:center;gap:6px}
+    .dot{width:12px;height:12px;border-radius:50%}
+    .dot.blue{background:var(--wm-blue)}.dot.gold{background:var(--wm-gold)}.dot.steel{background:var(--wm-steel)}
+    [data-lang]{display:none}
+    [data-lang="ar"]{text-align:inherit}
+    .show{display:block}
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="row">
+        <div class="brand">
+          <!-- استبدل مسار الشعار أدناه -->
+          <img src="logo.jpg" alt="WM Logo">
+          <span id="brandText">وايت إم – للمستلزمات الطبية</span>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button id="toggleLang" class="btn" aria-label="Toggle language">EN</button>
+          <a href="#contact" class="btn primary" id="ctaTop">تواصل معنا</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container grid g-2">
+      <div>
+       <div data-lang="ar" class="show">
+  <h1>وايت إم للمستلزمات الطبية</h1>
+  <p>تأسست عام 2023 لتكون شريكاً موثوقاً في قطاع الرعاية الصحية، نوفر أحدث المستلزمات الطبية بأعلى جودة، ونسعى لتطوير الرعاية الصحية في مصر والتوسع إلى أفريقيا والشرق الأوسط.</p>
+</div>
+
+<div data-lang="en">
+  <h1>White M for Medical Supplies</h1>
+  <p>Founded in 2023 as a trusted partner in the healthcare sector, providing the latest high-quality medical supplies, aiming to improve healthcare in Egypt and expand into Africa and the Middle East.</p>
+</div>
+
+        <div class="chips">
+          <span class="chip">ISO‑ready</span>
+          <span class="chip">After‑sales</span>
+          <span class="chip">Fast support</span>
+        </div>
+      </div>
+      <div>
+        <svg viewBox="0 0 600 200" style="width:100%;height:160px">
+          <path d="M0,100 L100,100 L130,60 L150,140 L170,100 L240,100 L260,40 L280,160 L300,100 L600,100" fill="none" stroke="var(--wm-steel)" stroke-width="6" stroke-linecap="round" />
+        </svg>
+        <div class="card" style="margin-top:-18px">
+            <img src="logo EN.jpg" alt="WM Logo">
+        </div>
+      </div>
+    </div>
+    <div class="palette">
+      <div style="background:var(--wm-blue)"></div>
+      <div style="background:var(--wm-gold)"></div>
+      <div style="background:var(--wm-steel)"></div>
+      <div style="background:#fff"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="container" id="about" style="padding:32px 0">
+    <h2 data-lang="ar" class="show">نبذة عن الشركة</h2>
+    <h2 data-lang="en">About Us</h2>
+  <p data-lang="ar" class="show">
+    تأسست شركة "وايت إم للمستلزمات الطبية" في عام 2023، لتكون شريكاً موثوقاً في قطاع الرعاية الصحية. نعمل بشغف على توفير أحدث وأفضل المستلزمات الطبية، بهدف المساهمة الفعالة في تحسين جودة الخدمات الصحية المقدمة في مصر، ومع تطلعات للتوسع في أسواق أفريقيا والشرق الأوسط.
+    <br><br>
+    <strong>رؤيتنا:</strong> توفير مستلزمات طبية عالية الجودة تساهم في تحسين الرعاية الصحية في مصر.
+    <br>
+    <strong>مهمتنا:</strong> أن نكون الشريك الموثوق الأول للمؤسسات الطبية في مصر وأفريقيا والشرق الأوسط، من خلال تقديم حلول متكاملة تلبي احتياجاتهم وتتجاوز توقعاتهم.
+</p>
+
+    <p data-lang="en">
+Founded in 2023, White M for Medical Supplies is a trusted partner in the healthcare sector. We are dedicated to providing the latest and highest-quality medical supplies, with the primary goal of contributing to the improvement of healthcare services in Egypt, and with aspirations to expand into the markets of Africa and the Middle East.
+<br><br>
+<strong>Our Vision:</strong> To provide high-quality medical supplies that contribute to improving healthcare in Egypt.
+            <br>
+    <strong>Our Mission:</strong> To be the first trusted partner for medical institutions in Egypt, Africa, and the Middle East by delivering integrated solutions that meet and exceed their expectations.
+    </p>
+
+
+    <div class="cards" style="margin-top:16px">
+     <div class="card" style="display:flex;gap:10px;align-items:flex-start">
+  <div class="dot gold"></div>
+  <div data-lang="ar" class="show">منذ 2023 — بداية مسيرتنا في خدمة القطاع الطبي</div>
+  <div data-lang="en">Since 2023 — Our journey in serving the healthcare sector</div>
+</div>
+
+      <div class="card" style="display:flex;gap:10px;align-items:flex-start">
+        <div class="dot gold"></div>
+        <div data-lang="ar" class="show">شبكة توريد موثوقة</div>
+        <div data-lang="en">Reliable supply network</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="container" id="services" style="padding:32px 0">
+    <h2 data-lang="ar" class="show">خدماتنا / منتجاتنا</h2>
+    <h2 data-lang="en">Our Services / Products</h2>
+
+   <div class="cards cols-4" style="margin-top:16px">
+  <div class="card">
+    <strong data-lang="ar" class="show">المستلزمات الطبية العامة</strong>
+    <strong data-lang="en">General Medical Supplies</strong>
+    <p data-lang="ar" class="show">لخدمة الاحتياجات اليومية للمراكز الطبية والمستشفيات.</p>
+    <p data-lang="en">To serve the daily needs of medical centers and hospitals.</p>
+  </div>
+  <div class="card">
+    <strong data-lang="ar" class="show">مستلزمات قسطرة القلب</strong>
+    <strong data-lang="en">Cardiac Catheterization Supplies</strong>
+    <p data-lang="ar" class="show">توفير أدوات متخصصة وذات جودة عالية لدعم العمليات الجراحية الدقيقة.</p>
+    <p data-lang="en">Providing specialized and high-quality tools to support intricate surgical procedures.</p>
+  </div>
+</div>
+  </section>
+
+<section class="container" id="advantage" style="padding:32px 0">
+  <h2 data-lang="ar" class="show">لماذا تختار وايت إم؟</h2>
+  <h2 data-lang="en">Why Choose White M?</h2>
+  <ul>
+    <li data-lang="ar" class="show">الجودة العالية: نحرص على اختيار منتجاتنا بعناية فائقة لضمان سلامة المرضى وكفاءة العمل.</li>
+    <li data-lang="ar" class="show">سعر تنافسي: نقدم أفضل الأسعار مع الحفاظ على أعلى معايير الجودة.</li>
+    <li data-lang="ar" class="show">سرعة في التوريد والتواصل: نلتزم بالتوصيل السريع والدعم الفني الفوري.</li>
+
+    <li data-lang="en">Superior Quality: We carefully select our products to ensure patient safety and efficiency.</li>
+    <li data-lang="en">Competitive Pricing: Best market prices with top quality.</li>
+    <li data-lang="en">Prompt Delivery and Communication: Fast delivery with immediate support.</li>
+  </ul>
+</section>
+
+  <!-- CERTIFICATIONS
+  <section class="container" id="certs" style="padding:32px 0">
+    <div class="row" style="padding:0">
+      <h2 data-lang="ar" class="show">اعتمادات وشهادات</h2>
+      <h2 data-lang="en">Certifications</h2>
+      <small style="color:#6b7280" data-lang="ar" class="show">ارفق صور الشهادات (ISO، سجل تجاري، تراخيص).</small>
+      <small style="color:#6b7280" data-lang="en">Attach images of certifications (ISO, registry, licenses).</small>
+    </div>
+    <div class="cards cols-4" style="margin-top:16px">
+      <div class="card dash placeholder">ارفع صورة شهادة هنا</div>
+      <div class="card dash placeholder">ارفع صورة شهادة هنا</div>
+      <div class="card dash placeholder">ارفع صورة شهادة هنا</div>
+      <div class="card dash placeholder">ارفع صورة شهادة هنا</div>
+    </div>
+  </section> -->
+
+  <!-- CLIENTS
+  <section class="container" id="clients" style="padding:32px 0">
+    <div class="row" style="padding:0">
+      <h2 data-lang="ar" class="show">عملاؤنا</h2>
+      <h2 data-lang="en">Our Clients</h2>
+      <small data-lang="ar" class="show">تستهدف شركة وايت إم للمستلزمات الطبية المراكز الطبية والمستشفيات، ونسعى لبناء علاقات طويلة الأمد قائمة على الثقة والاحترافية.</small>
+    <small data-lang="en">White M for Medical Supplies targets medical centers and hospitals, and we strive to build long-term relationships based on trust and professionalism.</small>
+    </div>
+    <div class="cards cols-4" style="margin-top:16px">
+      <div class="dash placeholder">شعار عميل</div>
+      <div class="dash placeholder">شعار عميل</div>
+      <div class="dash placeholder">شعار عميل</div>
+      <div class="dash placeholder">شعار عميل</div>
+      <div class="dash placeholder">شعار عميل</div>
+      <div class="dash placeholder">شعار عميل</div>
+      <div class="dash placeholder">شعار عميل</div>
+      <div class="dash placeholder">شعار عميل</div>
+    </div>
+  </section>
+ -->
+  <!-- CONTACT -->
+  <section class="container" id="contact" style="padding:32px 0">
+    <h2 data-lang="ar" class="show">معلومات التواصل</h2>
+    <h2 data-lang="en">Contact Details</h2>
+
+    <div class="contact-grid" style="margin-top:16px">
+      <div class="cards">
+        <div class="card">
+  <div style="font-size:13px;color:#6b7280" data-lang="ar" class="show">العنوان</div>
+  <div style="font-size:13px;color:#6b7280" data-lang="en">Address</div>
+
+  <div data-lang="ar" class="show" style="font-weight:600">
+    برج 6 س مدينة الفسطاط الجديدة - القاهرة - مصر
+  </div>
+  <div data-lang="en" style="font-weight:600">
+    Tower 6S, New Fustat City – Cairo, Egypt
+  </div>
+</div>
+
+        <div class="card">
+          <div style="font-size:13px;color:#6b7280" data-lang="ar" class="show">الهاتف</div>
+          <div style="font-weight:600">01000634369</div>
+        </div>
+        <div class="card">
+          <div style="font-size:13px;color:#6b7280" data-lang="ar" class="show">البريد الإلكتروني</div>
+          <div style="font-weight:600">whitemformedicalsupplies@gmail.com</div>
+        </div>
+        
+      </div>
+      <form class="card">
+        <label class="field">
+          <span data-lang="ar" class="show">الاسم</span>
+          <span data-lang="en">Name</span>
+          <input placeholder="اكتب الاسم / Enter name" />
+        </label>
+        <label class="field" style="margin-top:10px">
+          <span data-lang="ar" class="show">البريد</span>
+          <span data-lang="en">Email</span>
+          <input type="email" placeholder="name@example.com" />
+        </label>
+        <label class="field" style="margin-top:10px">
+          <span data-lang="ar" class="show">الرسالة</span>
+          <span data-lang="en">Message</span>
+          <textarea placeholder="اكتب رسالتك هنا / Write your message here"></textarea>
+        </label>
+        <button type="button" class="btn primary" style="width:100%;justify-content:center;margin-top:12px" id="ctaSend">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container foot">
+      <div id="copyright">© <span id="year"></span> WM Medical. جميع الحقوق محفوظة.</div>
+      <div class="dots"><span>Palette:</span>
+        <span class="dot blue"></span>
+        <span class="dot gold"></span>
+        <span class="dot steel"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('toggleLang');
+    const brandText = document.getElementById('brandText');
+    const ctaTop = document.getElementById('ctaTop');
+    const ctaSend = document.getElementById('ctaSend');
+    const html = document.documentElement;
+
+    function setLang(lang){
+      const isAr = lang === 'ar';
+      html.lang = lang; html.dir = isAr ? 'rtl' : 'ltr';
+      // toggle visibility
+      document.querySelectorAll('[data-lang]').forEach(el=>{
+        el.classList.toggle('show', el.getAttribute('data-lang')===lang);
+      });
+      // swap header texts
+      brandText.textContent = isAr ? 'وايت إم – للمستلزمات الطبية' : 'WM Medical Supplies';
+      ctaTop.textContent = isAr ? 'تواصل معنا' : 'Contact us';
+      ctaSend.textContent = isAr ? 'إرسال' : 'Send';
+      toggleBtn.textContent = isAr ? 'EN' : 'AR';
+      // footer copy
+      document.getElementById('copyright').innerHTML = `© <span id="year"></span> WM Medical. ${isAr? 'جميع الحقوق محفوظة.' : 'All rights reserved.'}`;
+      document.getElementById('year').textContent = new Date().getFullYear();
+    }
+
+    toggleBtn.addEventListener('click', ()=>{
+      const to = document.documentElement.lang === 'ar' ? 'en' : 'ar';
+      setLang(to);
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
